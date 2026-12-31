@@ -1,0 +1,5 @@
+[package]
+name = "darklight-sample"
+version = "0.1.7"
+published_at = 2026-12-31T08:00:00Z
+enabled = true

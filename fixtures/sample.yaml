@@ -1,0 +1,16 @@
+name: Verify Packaging
+on:
+  push:
+    branches:
+      - master
+
+defaults: &node_defaults
+  node-version: "22"
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Config
+        with: *node_defaults

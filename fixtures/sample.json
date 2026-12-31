@@ -1,0 +1,8 @@
+{
+  "name": "darklight",
+  "version": "0.1.7",
+  "features": {
+    "semanticHighlighting": true,
+    "languages": ["typescript", "vue", "python"]
+  }
+}

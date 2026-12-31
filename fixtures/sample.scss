@@ -1,0 +1,18 @@
+$spacing: 12px;
+
+@mixin panel-box($pad: $spacing) {
+  padding: $pad;
+  @if $pad > 8px {
+    border-radius: 6px;
+  } @else {
+    border-radius: 2px;
+  }
+}
+
+.panel {
+  @include panel-box(16px);
+
+  &__title {
+    font-weight: 700;
+  }
+}

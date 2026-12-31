@@ -1,0 +1,12 @@
+:root {
+  --dl-accent: #00ffff;
+  --dl-bg: #181818;
+}
+
+#app .card:hover,
+.card::before {
+  color: var(--dl-accent);
+  background-color: var(--dl-bg);
+  width: calc(100% - 16px);
+  z-index: 10 !important;
+}
