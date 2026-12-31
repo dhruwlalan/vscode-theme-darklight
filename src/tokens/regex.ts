@@ -2,11 +2,11 @@ import { palette } from "../palette.js";
 import type { TokenRule } from "../types.js";
 
 export function getRegexTokens(): TokenRule[] {
-  const { legacy } = palette;
+  const { accent } = palette;
 
   return [
     {
-      name: "Regular expression groups",
+      name: "Regular expression groups and character classes",
       scope: [
         "punctuation.definition.group.regexp",
         "punctuation.definition.group.assertion.regexp",
@@ -16,7 +16,7 @@ export function getRegexTokens(): TokenRule[] {
         "keyword.operator.negation.regexp",
         "support.other.parenthesis.regexp",
       ],
-      settings: { foreground: legacy.darkPlusString },
+      settings: { foreground: accent.orange },
     },
     {
       scope: [
@@ -25,15 +25,15 @@ export function getRegexTokens(): TokenRule[] {
         "constant.other.character-class.regexp",
         "constant.character.set.regexp",
       ],
-      settings: { foreground: legacy.darkPlusRegexChar },
+      settings: { foreground: accent.coral },
     },
     {
       scope: ["keyword.operator.or.regexp", "keyword.control.anchor.regexp"],
-      settings: { foreground: legacy.darkPlusRegexOp },
+      settings: { fontStyle: "bold", foreground: accent.operatorDark },
     },
     {
       scope: "keyword.operator.quantifier.regexp",
-      settings: { foreground: legacy.darkPlusRegexQuant },
+      settings: { fontStyle: "bold", foreground: accent.operatorMedium },
     },
   ];
 }

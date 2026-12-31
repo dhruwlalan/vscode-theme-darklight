@@ -25,14 +25,13 @@ export function getWebTokens(): TokenRule[] {
 
     // CSS / SCSS
     {
-      scope: ["source.css"],
-      settings: { fontStyle: "", foreground: text.white },
-    },
-    {
       scope: [
         "punctuation.definition.keyword.css",
         "punctuation.definition.keyword.scss",
-        "keyword.control",
+        "keyword.control.css",
+        "keyword.control.scss",
+        "keyword.control.at-rule.css",
+        "keyword.control.at-rule.scss",
       ],
       settings: { fontStyle: "", foreground: accent.deepPink },
     },
@@ -90,6 +89,7 @@ export function getWebTokens(): TokenRule[] {
       ],
       settings: { fontStyle: "bold", foreground: accent.operatorMedium },
     },
+    // SCSS @if / @else condition values
     {
       scope: [
         "meta.at-rule.if.scss support.constant.property-value.css",
@@ -169,7 +169,7 @@ export function getVueAndReactTokens(): TokenRule[] {
   const { text, accent, vue } = palette;
 
   return [
-    // VUE
+    // Vue
     {
       scope: ["text.html.vue-html", "source.vue"],
       settings: { fontStyle: "", foreground: text.white },
@@ -177,6 +177,7 @@ export function getVueAndReactTokens(): TokenRule[] {
     {
       scope: [
         "text.html.vue-html string.quoted.double.html",
+        "text.html.vue-html string.quoted.single.html",
         "text.html.vue-html punctuation.definition.string",
       ],
       settings: { fontStyle: "", foreground: accent.operatorMedium },
@@ -233,7 +234,7 @@ export function getVueAndReactTokens(): TokenRule[] {
       settings: { fontStyle: "", foreground: vue.bind },
     },
 
-    // REACT
+    // React
     {
       scope: ["entity.name.tag support.class.component"],
       settings: { foreground: accent.hotPink },

@@ -2,7 +2,7 @@ import { palette } from "../palette.js";
 import type { TokenRule } from "../types.js";
 
 export function getCommonTokens(): TokenRule[] {
-  const { text, accent, legacy } = palette;
+  const { text, accent } = palette;
 
   return [
     {
@@ -15,41 +15,41 @@ export function getCommonTokens(): TokenRule[] {
     },
     {
       scope: "header",
-      settings: { foreground: legacy.headerNavy },
+      settings: { fontStyle: "bold", foreground: accent.skyBlue },
     },
     // Invalid
     {
       scope: "invalid",
       settings: { foreground: accent.tomato },
     },
-    // Punctuations
+    // Base text and punctuation
     {
       scope: ["punctuation", "text", "source"],
       settings: { fontStyle: "", foreground: text.white },
     },
-    // Comment
+    // Comments
     {
       scope: ["comment", "punctuation.definition.comment"],
       settings: { foreground: text.comment },
     },
-    // String
+    // Strings
     {
       scope: ["string", "punctuation.definition.string", "source.coffee.embedded"],
       settings: { foreground: accent.springGreen },
     },
-    // String Interpolation
+    // String interpolation
     {
       scope: [
         "punctuation.definition.template-expression.begin",
         "punctuation.definition.template-expression.end",
       ],
-      settings: { fontStyle: "", foreground: accent.interpolation },
+      settings: { fontStyle: "", foreground: accent.skyBlue },
     },
     {
       scope: ["punctuation.definition.interpolation", "punctuation.section.embedded"],
-      settings: { fontStyle: "bold", foreground: accent.interpolation },
+      settings: { fontStyle: "bold", foreground: accent.skyBlue },
     },
-    // Constant
+    // Constants
     {
       scope: [
         "constant",

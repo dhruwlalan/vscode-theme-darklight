@@ -6,7 +6,11 @@ export function getEnvMakefileTokens(): TokenRule[] {
 
   return [
     {
-      scope: ["variable.other.makefile"],
+      scope: ["entity.name.function.makefile", "support.function.makefile"],
+      settings: { fontStyle: "bold", foreground: accent.cyan },
+    },
+    {
+      scope: ["variable.other.makefile", "variable.language.makefile"],
       settings: { fontStyle: "", foreground: text.white },
     },
     {
@@ -14,7 +18,7 @@ export function getEnvMakefileTokens(): TokenRule[] {
       settings: { fontStyle: "", foreground: accent.deepPink },
     },
     {
-      scope: ["source.makefile"],
+      scope: ["string.quoted.single.makefile", "string.quoted.double.makefile"],
       settings: { fontStyle: "", foreground: accent.springGreen },
     },
   ];

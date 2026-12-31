@@ -1,7 +1,7 @@
 import { alpha, palette } from "../palette.js";
 
 export function getWorkbenchColors(): Record<string, string> {
-  const { surfaces, text, accent, legacy } = palette;
+  const { surfaces, text, accent } = palette;
 
   return {
     // Scrollbar
@@ -12,9 +12,9 @@ export function getWorkbenchColors(): Record<string, string> {
 
     // Activity Bar
     "activityBar.background": surfaces.editor,
-    "activityBar.foreground": text.activityBar,
-    "activityBarBadge.background": legacy.oneDarkBadgeBg,
-    "activityBarBadge.foreground": legacy.oneDarkBadgeFg,
+    "activityBar.foreground": text.white,
+    "activityBarBadge.background": accent.cyan,
+    "activityBarBadge.foreground": surfaces.titleBar,
 
     // Side Bar
     "sideBar.background": surfaces.sideBar,

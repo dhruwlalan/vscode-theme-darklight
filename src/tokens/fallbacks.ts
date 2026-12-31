@@ -1,47 +1,46 @@
 import { palette } from "../palette.js";
 import type { TokenRule } from "../types.js";
 
-export function getUnownTokens(): TokenRule[] {
-  const { accent, legacy } = palette;
+export function getFallbackTokens(): TokenRule[] {
+  const { text, accent } = palette;
 
   return [
     {
       scope: ["meta.embedded", "source.groovy.embedded"],
-      settings: { foreground: legacy.darkPlusFg },
+      settings: { foreground: text.white },
     },
     {
       scope: "meta.diff.header",
-      settings: { foreground: legacy.darkPlusBlue },
+      settings: { fontStyle: "bold", foreground: accent.skyBlue },
     },
     {
       scope: ["meta.preprocessor", "entity.name.function.preprocessor"],
-      settings: { foreground: legacy.darkPlusBlue },
+      settings: { foreground: accent.skyBlue },
     },
     {
       scope: "meta.preprocessor.string",
-      settings: { foreground: legacy.darkPlusString },
+      settings: { foreground: accent.springGreen },
     },
     {
       scope: "meta.preprocessor.numeric",
-      settings: { foreground: legacy.darkPlusNumber },
+      settings: { foreground: accent.violet },
     },
     {
       scope: "meta.structure.dictionary.key.python",
-      settings: { foreground: legacy.darkPlusVar },
+      settings: { foreground: accent.coral },
     },
     {
       scope: "support.function.git-rebase",
-      settings: { foreground: legacy.darkPlusVar },
+      settings: { foreground: accent.cyan },
     },
     {
       scope: "constant.sha.git-rebase",
-      settings: { foreground: legacy.darkPlusNumber },
+      settings: { foreground: accent.violet },
     },
     {
       name: "Types declaration and references",
       scope: [
         "meta.return-type",
-        "support.class",
         "support.type",
         "entity.name.type",
         "entity.name.namespace",
@@ -75,6 +74,11 @@ export function getUnownTokens(): TokenRule[] {
         "storage.type.primitive.groovy",
       ],
       settings: { foreground: accent.classYellow },
+    },
+    {
+      name: "Support classes",
+      scope: "support.class",
+      settings: { fontStyle: "bold", foreground: accent.classYellow },
     },
   ];
 }

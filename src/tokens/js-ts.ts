@@ -5,7 +5,7 @@ export function getJsTsTokens(): TokenRule[] {
   const { text, accent } = palette;
 
   return [
-    // Punctuations
+    // Punctuations & identifiers
     {
       scope: [
         "variable.other.readwrite.js",
@@ -22,10 +22,33 @@ export function getJsTsTokens(): TokenRule[] {
       ],
       settings: { fontStyle: "", foreground: text.white },
     },
-    // Operators Light
+    // Word operators (keep keyword pink instead of symbol operator yellow)
     {
       scope: [
-        "keyword.operator",
+        "keyword.operator.new.js",
+        "keyword.operator.expression.typeof.js",
+        "keyword.operator.expression.instanceof.js",
+        "keyword.operator.expression.in.js",
+        "keyword.operator.expression.delete.js",
+        "keyword.operator.expression.void.js",
+        "keyword.operator.new.ts",
+        "keyword.operator.expression.typeof.ts",
+        "keyword.operator.expression.instanceof.ts",
+        "keyword.operator.expression.in.ts",
+        "keyword.operator.expression.delete.ts",
+        "keyword.operator.expression.void.ts",
+        "keyword.operator.expression.keyof.ts",
+        "keyword.operator.expression.is.ts",
+        "keyword.operator.expression.as.ts",
+        "keyword.operator.expression.infer.ts",
+      ],
+      settings: { fontStyle: "", foreground: accent.deepPink },
+    },
+    // Operators Light (scoped to JS/TS)
+    {
+      scope: [
+        "source.js keyword.operator",
+        "source.ts keyword.operator",
         "keyword.operator.assignment.js",
         "keyword.operator.relational.js",
         "keyword.operator.assignment.ts",
@@ -53,7 +76,7 @@ export function getJsTsTokens(): TokenRule[] {
       ],
       settings: { fontStyle: "bold", foreground: accent.operatorDark },
     },
-    // Classes
+    // Classes & namespace aliases
     {
       scope: [
         "variable.other.readwrite.alias.js",
@@ -65,7 +88,7 @@ export function getJsTsTokens(): TokenRule[] {
       ],
       settings: { fontStyle: "", foreground: accent.classYellow },
     },
-    // Imported Classes | DOM
+    // Imported objects / DOM
     {
       scope: ["variable.other.object.js", "variable.other.object.ts", "entity.name.type.enum.ts"],
       settings: { fontStyle: "", foreground: accent.classYellowLight },
@@ -88,19 +111,18 @@ export function getJsTsTokens(): TokenRule[] {
       ],
       settings: { fontStyle: "bold", foreground: accent.hotPink },
     },
-    // Try Catch | parameters
+    // Try Catch | parameters | decorators
     {
       scope: [
         "variable.parameter.js",
         "keyword.control.trycatch.js",
-        "punctuation.definition.character-class.regexp",
         "variable.parameter.ts",
         "punctuation.decorator.ts",
         "keyword.control.trycatch.ts",
       ],
       settings: { fontStyle: "", foreground: accent.orange },
     },
-    // Objects Keys
+    // Object keys & properties
     {
       scope: [
         "meta.object-literal.key.js",
@@ -119,17 +141,18 @@ export function getJsTsTokens(): TokenRule[] {
     {
       scope: [
         "punctuation.definition.binding-pattern.object.js",
+        "punctuation.definition.binding-pattern.array.js",
         "punctuation.definition.binding-pattern.object.ts",
+        "punctuation.definition.binding-pattern.array.ts",
       ],
-      settings: { fontStyle: "", foreground: accent.destructuring },
+      settings: { fontStyle: "", foreground: accent.classYellow },
     },
-    // Support Class
+    // Support Class & Modules
     {
       scope: [
         "support.constant.math.js",
         "entity.name.type.module.js",
         "entity.name.type.class.js",
-        "support.class",
         "entity.name.type.module.ts",
         "entity.name.type.class.ts",
         "entity.other.inherited-class.ts",
@@ -141,7 +164,7 @@ export function getJsTsTokens(): TokenRule[] {
       scope: ["variable.language.this.js", "variable.language.this.ts"],
       settings: { fontStyle: "bold", foreground: accent.operatorMedium },
     },
-    // TS Specific
+    // TS Specific types
     {
       scope: [
         "entity.name.type.ts",

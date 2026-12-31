@@ -2,48 +2,48 @@ import { palette } from "../palette.js";
 import type { TokenRule } from "../types.js";
 
 export function getMarkdownTokens(): TokenRule[] {
-  const { legacy } = palette;
+  const { text, accent } = palette;
 
   return [
     {
       scope: "markup.bold",
-      settings: { fontStyle: "bold", foreground: legacy.darkPlusBlue },
+      settings: { fontStyle: "bold", foreground: accent.classYellow },
     },
     {
       scope: "markup.italic",
-      settings: { fontStyle: "italic" },
+      settings: { fontStyle: "italic", foreground: accent.classYellowLight },
     },
     {
       scope: "markup.inserted",
-      settings: { foreground: legacy.mdInserted },
+      settings: { foreground: accent.springGreen },
     },
     {
       scope: "markup.deleted",
-      settings: { foreground: legacy.mdDeleted },
+      settings: { foreground: accent.tomato },
     },
     {
       scope: "markup.changed",
-      settings: { foreground: legacy.darkPlusBlue },
+      settings: { foreground: accent.orange },
     },
     {
       scope: ["markup.heading", "heading.1.markdown punctuation"],
-      settings: { fontStyle: "bold", foreground: legacy.mdHeading },
+      settings: { fontStyle: "bold", foreground: accent.cyan },
     },
     {
       scope: ["punctuation.definition.quote.begin.markdown", "markup.quote.markdown"],
-      settings: { foreground: legacy.mdQuote },
+      settings: { fontStyle: "italic", foreground: text.tabInactive },
     },
     {
       scope: ["markup.fenced_code.block.markdown punctuation"],
-      settings: { fontStyle: "bold", foreground: legacy.mdFence },
+      settings: { fontStyle: "bold", foreground: accent.coral },
     },
     {
       scope: ["fenced_code.block.language.markdown"],
-      settings: { fontStyle: "bold", foreground: legacy.mdLang },
+      settings: { fontStyle: "bold", foreground: accent.operatorDark },
     },
     {
       scope: "punctuation.definition.list.begin.markdown",
-      settings: { foreground: legacy.mdList },
+      settings: { fontStyle: "bold", foreground: accent.deepPink },
     },
     {
       scope: [
@@ -51,15 +51,15 @@ export function getMarkdownTokens(): TokenRule[] {
         "punctuation.definition.string.end.markdown",
         "punctuation.definition.metadata.markdown",
       ],
-      settings: { fontStyle: "bold", foreground: legacy.mdFence },
+      settings: { fontStyle: "bold", foreground: accent.coral },
     },
     {
       scope: ["meta.link.inline.markdown"],
-      settings: { foreground: legacy.mdLinkInline },
+      settings: { foreground: accent.violet },
     },
     {
       scope: ["string.other.link.title.markdown"],
-      settings: { fontStyle: "bold", foreground: legacy.mdLinkTitle },
+      settings: { fontStyle: "bold", foreground: accent.skyBlue },
     },
   ];
 }
