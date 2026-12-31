@@ -70,7 +70,7 @@ jobs:
           npx vsce "${ARGS[@]}"
 
       - name: Upload VSIX artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: vscode-theme-darklight
           path: extension.vsix
