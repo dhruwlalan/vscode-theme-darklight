@@ -11,6 +11,15 @@ on:
         required: false
         default: false
         type: boolean
+      target:
+        description: "Registry target (manual runs only)"
+        required: false
+        default: "both"
+        type: choice
+        options:
+          - both
+          - marketplace
+          - openvsx
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -77,6 +86,7 @@ jobs:
           retention-days: 14
 
       - name: Publish to Visual Studio Marketplace (OIDC)
+        if: github.event_name != 'workflow_dispatch' || inputs.target == 'both' || inputs.target == 'marketplace'
         env:
           PRE_RELEASE: ${{ inputs.pre_release == true }}
         run: |
@@ -85,3 +95,7 @@ jobs:
             ARGS+=(--pre-release)
           fi
           npx vsce "${ARGS[@]}"
+
+      - name: Publish to Open VSX (OIDC)
+        if: github.event_name != 'workflow_dispatch' || inputs.target == 'both' || inputs.target == 'openvsx'
+        run: npx ovsx publish extension.vsix --trusted-publishing
