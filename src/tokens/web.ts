@@ -22,6 +22,14 @@ export function getWebTokens(): TokenRule[] {
       scope: ["punctuation.definition.entity.html"],
       settings: { fontStyle: "bold", foreground: accent.orange },
     },
+    {
+      scope: [
+        "punctuation.definition.tag.begin",
+        "punctuation.definition.tag.end",
+        "punctuation.definition.tag",
+      ],
+      settings: { fontStyle: "", foreground: text.tabInactive },
+    },
 
     // CSS / SCSS
     {

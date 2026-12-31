@@ -2,7 +2,7 @@ import { palette } from "../palette.js";
 import type { TokenRule } from "../types.js";
 
 export function getLanguageTokens(): TokenRule[] {
-  const { accent } = palette;
+  const { text, accent } = palette;
 
   return [
     // Python
@@ -49,6 +49,19 @@ export function getLanguageTokens(): TokenRule[] {
         "punctuation.definition.fstring-expression.python",
       ],
       settings: { fontStyle: "", foreground: accent.skyBlue },
+    },
+    {
+      scope: [
+        "string.quoted.docstring.multi.python",
+        "string.quoted.docstring.single.python",
+        "string.quoted.docstring.raw.multi.python",
+        "string.quoted.docstring.raw.single.python",
+      ],
+      settings: { fontStyle: "italic", foreground: text.tabInactive },
+    },
+    {
+      scope: ["keyword.operator.logical.python"],
+      settings: { fontStyle: "", foreground: accent.hotPink },
     },
 
     // Go
@@ -108,8 +121,25 @@ export function getLanguageTokens(): TokenRule[] {
 
     // SQL
     {
-      scope: ["keyword.other.DML.sql", "keyword.other.DDL.sql", "keyword.other.sql"],
+      scope: [
+        "keyword.other.DML.sql",
+        "keyword.other.DDL.sql",
+        "keyword.other.order.sql",
+        "keyword.other.sql",
+      ],
       settings: { fontStyle: "bold", foreground: accent.deepPink },
+    },
+    {
+      scope: [
+        "keyword.operator.comparison.sql",
+        "keyword.operator.math.sql",
+        "keyword.operator.concatenator.sql",
+      ],
+      settings: { fontStyle: "bold", foreground: accent.operatorMedium },
+    },
+    {
+      scope: ["keyword.operator.star.sql"],
+      settings: { fontStyle: "bold", foreground: accent.operatorDark },
     },
     {
       scope: ["support.function.sql"],

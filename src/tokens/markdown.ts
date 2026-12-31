@@ -26,8 +26,53 @@ export function getMarkdownTokens(): TokenRule[] {
       settings: { foreground: accent.orange },
     },
     {
-      scope: ["markup.heading", "heading.1.markdown punctuation"],
+      scope: [
+        "markup.heading",
+        "heading.1.markdown punctuation",
+        "markup.heading.setext.1.markdown",
+      ],
       settings: { fontStyle: "bold", foreground: accent.cyan },
+    },
+    {
+      scope: [
+        "heading.2.markdown",
+        "heading.2.markdown punctuation.definition.heading.markdown",
+        "markup.heading.setext.2.markdown",
+      ],
+      settings: { fontStyle: "bold", foreground: accent.skyBlue },
+    },
+    {
+      scope: [
+        "heading.3.markdown",
+        "heading.3.markdown punctuation.definition.heading.markdown",
+        "heading.4.markdown",
+        "heading.4.markdown punctuation.definition.heading.markdown",
+        "heading.5.markdown",
+        "heading.5.markdown punctuation.definition.heading.markdown",
+        "heading.6.markdown",
+        "heading.6.markdown punctuation.definition.heading.markdown",
+      ],
+      settings: { fontStyle: "bold", foreground: accent.classYellow },
+    },
+    {
+      scope: [
+        "markup.inline.raw.string.markdown",
+        "markup.inline.raw.markdown",
+        "punctuation.definition.raw.markdown",
+      ],
+      settings: { foreground: accent.springGreen },
+    },
+    {
+      scope: ["markup.strikethrough.markdown"],
+      settings: { fontStyle: "strikethrough", foreground: text.tabInactive },
+    },
+    {
+      scope: ["markup.underline.link.markdown", "markup.underline.link.image.markdown"],
+      settings: { fontStyle: "underline", foreground: accent.skyBlue },
+    },
+    {
+      scope: ["meta.separator.markdown"],
+      settings: { foreground: text.muted },
     },
     {
       scope: ["punctuation.definition.quote.begin.markdown", "markup.quote.markdown"],

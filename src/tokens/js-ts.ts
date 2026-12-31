@@ -69,7 +69,14 @@ export function getJsTsTokens(): TokenRule[] {
         "source.jsx keyword.operator",
         "source.ts keyword.operator",
         "source.tsx keyword.operator",
-        ...forExts(["keyword.operator.assignment", "keyword.operator.relational"], JS_TS_EXTS),
+        ...forExts(
+          [
+            "keyword.operator.assignment",
+            "keyword.operator.relational",
+            "punctuation.accessor.optional",
+          ],
+          JS_TS_EXTS,
+        ),
       ],
       settings: { fontStyle: "bold", foreground: accent.operatorLight },
     },

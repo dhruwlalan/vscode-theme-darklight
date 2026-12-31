@@ -71,10 +71,15 @@ export function getCommonTokens(): TokenRule[] {
       ],
       settings: { foreground: text.white },
     },
-    // Keywords
+    // Keywords & declarations
     {
       scope: ["storage", "keyword", "variable.language.wildcard.java", "entity.name.operator"],
       settings: { foreground: accent.deepPink },
+    },
+    // Control flow keywords (brighter contrast for if, return, await, loops)
+    {
+      scope: ["keyword.control"],
+      settings: { foreground: accent.hotPink },
     },
     // Functions
     {

@@ -7,7 +7,7 @@ export function getWorkbenchColors(): Record<string, string> {
 
   return {
     // Base Chrome
-    focusBorder: alpha(accent.cyan, 0x30 / 255),
+    focusBorder: alpha(accent.cyan, 0.55),
     foreground: text.white,
     disabledForeground: text.muted,
     "widget.shadow": alpha(surfaces.titleBar, 0.6),
@@ -123,8 +123,9 @@ export function getWorkbenchColors(): Record<string, string> {
     "editorLineNumber.foreground": alpha(accent.cyan, 0x80 / 255),
     "editorLineNumber.activeForeground": accent.cyan,
     "editorCursor.foreground": text.white,
+    "editorCursor.background": surfaces.titleBar,
     "editor.lineHighlightBackground": surfaces.lineHighlight,
-    "editor.lineHighlightBorder": surfaces.transparent,
+    "editor.lineHighlightBorder": alpha(accent.cyan, 0.14),
     "editor.selectionBackground": alpha(accent.cyan, 0x30 / 255),
     "editor.inactiveSelectionBackground": alpha(accent.cyan, 0.12),
     "editor.selectionHighlightBackground": alpha(accent.cyan, 0x10 / 255),
@@ -157,7 +158,7 @@ export function getWorkbenchColors(): Record<string, string> {
     "editorIndentGuide.background1": surfaces.indentGuide,
     "editorIndentGuide.activeBackground1": alpha(accent.cyan, 0.4),
     "editorBracketMatch.background": alpha(accent.cyan, 0x30 / 255),
-    "editorBracketMatch.border": surfaces.transparent,
+    "editorBracketMatch.border": alpha(accent.cyan, 0.65),
     "editorBracketHighlight.foreground1": accent.classYellow,
     "editorBracketHighlight.foreground2": accent.hotPink,
     "editorBracketHighlight.foreground3": accent.cyan,
@@ -434,6 +435,18 @@ export function getWorkbenchColors(): Record<string, string> {
     "settings.modifiedItemIndicator": accent.cyan,
     "settings.focusedRowBackground": alpha(accent.cyan, 0.08),
     "settings.focusedRowBorder": alpha(accent.cyan, 0.25),
+
+    // Notebooks
+    "notebook.editorBackground": surfaces.editor,
+    "notebook.cellEditorBackground": surfaces.sideBar,
+    "notebook.cellBorderColor": subtleBorder,
+    "notebook.focusedCellBorder": alpha(accent.cyan, 0.65),
+    "notebook.focusedEditorBorder": alpha(accent.cyan, 0.55),
+    "notebook.outputContainerBackgroundColor": surfaces.panel,
+    "notebook.cellToolbarSeparator": subtleBorder,
+    "notebookStatusRunningIcon.foreground": accent.cyan,
+    "notebookStatusSuccessIcon.foreground": accent.springGreen,
+    "notebookStatusErrorIcon.foreground": accent.tomato,
 
     // Charts & Testing
     "charts.red": accent.tomato,
