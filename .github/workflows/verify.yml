@@ -1,0 +1,38 @@
+name: Verify Packaging
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+    branches:
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: List packaged files
+        run: npx --yes @vscode/vsce@^4 ls --no-dependencies --tree
+
+      - name: Package extension
+        run: npx --yes @vscode/vsce@^4 package --no-dependencies --out extension.vsix
+
+      - name: Upload VSIX preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vscode-theme-darklight-preview
+          path: extension.vsix
+          retention-days: 7
