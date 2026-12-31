@@ -64,6 +64,6 @@
     "chroma-js": "^3.3.2",
     "commit-and-tag-version": "^13.6.3",
     "tsx": "^4.23.18",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
