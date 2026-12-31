@@ -675,16 +675,27 @@
     },
     {
       "scope": [
+        "keyword.key.export.dotenv"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF1493"
+      }
+    },
+    {
+      "scope": [
+        "variable.key.dotenv",
         "variable.other.env",
         "keyword.other.env"
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#FF9999"
+        "foreground": "#00BFFF"
       }
     },
     {
       "scope": [
+        "keyword.operator.assignment.dotenv",
         "keyword.operator.assignment.env",
         "punctuation.separator.key-value.env"
       ],
@@ -695,12 +706,50 @@
     },
     {
       "scope": [
+        "property.value.dotenv",
         "source.env string.unquoted",
         "source.env constant.numeric"
       ],
       "settings": {
         "fontStyle": "",
+        "foreground": "#F7FFB3"
+      }
+    },
+    {
+      "scope": [
+        "property.value.dotenv string.quoted.double.dotenv",
+        "property.value.dotenv string.quoted.single.dotenv"
+      ],
+      "settings": {
+        "fontStyle": "",
         "foreground": "#00FA9A"
+      }
+    },
+    {
+      "scope": [
+        "property.value.dotenv comment.line.dotenv"
+      ],
+      "settings": {
+        "foreground": "#808080"
+      }
+    },
+    {
+      "scope": [
+        "keyword.interpolation.begin.dotenv",
+        "keyword.interpolation.end.dotenv"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#00BFFF"
+      }
+    },
+    {
+      "scope": [
+        "variable.interpolation.dotenv"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FFFFFF"
       }
     },
     {
