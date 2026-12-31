@@ -8,6 +8,10 @@ on:
     branches:
       - master
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
@@ -18,17 +22,37 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint and format check
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build and check for drift
+        run: |
+          npm run build
+          git diff --exit-code themes/
+
+      - name: Run theme tests
+        run: npm test
 
       - name: List packaged files
-        run: npx --yes @vscode/vsce@^4 ls --no-dependencies --tree
+        run: npm run ls
 
       - name: Package extension
-        run: npx --yes @vscode/vsce@^4 package --no-dependencies --out extension.vsix
+        run: npx vsce package --no-dependencies --out extension.vsix
 
       - name: Upload VSIX preview artifact
         uses: actions/upload-artifact@v4
