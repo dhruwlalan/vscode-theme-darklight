@@ -674,6 +674,36 @@
     },
     {
       "scope": [
+        "variable.other.env",
+        "keyword.other.env"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator.assignment.env",
+        "punctuation.separator.key-value.env"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FF1493"
+      }
+    },
+    {
+      "scope": [
+        "source.env string.unquoted",
+        "source.env constant.numeric"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00FA9A"
+      }
+    },
+    {
+      "scope": [
         "entity.name.function.makefile",
         "support.function.makefile"
       ],
@@ -713,6 +743,75 @@
     },
     {
       "scope": [
+        "support.function.builtin.shell",
+        "entity.name.command.shell"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00FFFF"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.normal.shell",
+        "variable.other.special.shell",
+        "variable.other.positional.shell",
+        "variable.other.bracket.shell"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#F7FFB3"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.definition.variable.shell"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00BFFF"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator.pipe.shell",
+        "keyword.operator.redirect.shell"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#F0E68C"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator.logical.shell"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FFFF00"
+      }
+    },
+    {
+      "scope": [
+        "keyword.other.special-method.dockerfile",
+        "keyword.control.dockerfile"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF1493"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.dockerfile"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00FFFF"
+      }
+    },
+    {
+      "scope": [
         "support.type.property-name.json",
         "punctuation.support.type.property-name.begin.json",
         "punctuation.support.type.property-name.end.json"
@@ -731,6 +830,86 @@
       "settings": {
         "fontStyle": "",
         "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag.yaml"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.separator.key-value.mapping.yaml"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "scope": [
+        "string.unquoted.plain.out.yaml",
+        "string.unquoted.block.yaml"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00FA9A"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.definition.block.sequence.item.yaml"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF1493"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.anchor.yaml",
+        "variable.other.alias.yaml"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FFA500"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name.table.toml",
+        "entity.other.attribute-name.table.array.toml",
+        "entity.name.section.group-title.ini"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#00FFFF"
+      }
+    },
+    {
+      "scope": [
+        "keyword.key.toml",
+        "support.type.property-name.toml",
+        "support.type.property-name.table.toml",
+        "keyword.other.definition.ini"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "constant.other.time.datetime.offset.toml",
+        "constant.other.time.date.toml"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#EE82EE"
       }
     },
     {
@@ -989,13 +1168,24 @@
         "variable.other.constant.js",
         "meta.brace.round.js",
         "meta.brace.square.js",
+        "variable.other.readwrite.jsx",
+        "variable.other.constant.jsx",
+        "meta.brace.round.jsx",
+        "meta.brace.square.jsx",
         "variable.other.readwrite.ts",
         "variable.other.constant.ts",
         "meta.brace.round.ts",
         "meta.brace.square.ts",
+        "variable.other.readwrite.tsx",
+        "variable.other.constant.tsx",
+        "meta.brace.round.tsx",
+        "meta.brace.square.tsx",
         "keyword.operator.type.annotation.ts",
         "punctuation.definition.typeparameters.begin.ts",
-        "punctuation.definition.typeparameters.end.ts"
+        "punctuation.definition.typeparameters.end.ts",
+        "keyword.operator.type.annotation.tsx",
+        "punctuation.definition.typeparameters.begin.tsx",
+        "punctuation.definition.typeparameters.end.tsx"
       ],
       "settings": {
         "fontStyle": "",
@@ -1010,16 +1200,34 @@
         "keyword.operator.expression.in.js",
         "keyword.operator.expression.delete.js",
         "keyword.operator.expression.void.js",
+        "keyword.operator.new.jsx",
+        "keyword.operator.expression.typeof.jsx",
+        "keyword.operator.expression.instanceof.jsx",
+        "keyword.operator.expression.in.jsx",
+        "keyword.operator.expression.delete.jsx",
+        "keyword.operator.expression.void.jsx",
         "keyword.operator.new.ts",
         "keyword.operator.expression.typeof.ts",
         "keyword.operator.expression.instanceof.ts",
         "keyword.operator.expression.in.ts",
         "keyword.operator.expression.delete.ts",
         "keyword.operator.expression.void.ts",
+        "keyword.operator.new.tsx",
+        "keyword.operator.expression.typeof.tsx",
+        "keyword.operator.expression.instanceof.tsx",
+        "keyword.operator.expression.in.tsx",
+        "keyword.operator.expression.delete.tsx",
+        "keyword.operator.expression.void.tsx",
         "keyword.operator.expression.keyof.ts",
         "keyword.operator.expression.is.ts",
         "keyword.operator.expression.as.ts",
-        "keyword.operator.expression.infer.ts"
+        "keyword.operator.expression.infer.ts",
+        "keyword.operator.expression.satisfies.ts",
+        "keyword.operator.expression.keyof.tsx",
+        "keyword.operator.expression.is.tsx",
+        "keyword.operator.expression.as.tsx",
+        "keyword.operator.expression.infer.tsx",
+        "keyword.operator.expression.satisfies.tsx"
       ],
       "settings": {
         "fontStyle": "",
@@ -1029,11 +1237,17 @@
     {
       "scope": [
         "source.js keyword.operator",
+        "source.jsx keyword.operator",
         "source.ts keyword.operator",
+        "source.tsx keyword.operator",
         "keyword.operator.assignment.js",
         "keyword.operator.relational.js",
+        "keyword.operator.assignment.jsx",
+        "keyword.operator.relational.jsx",
         "keyword.operator.assignment.ts",
-        "keyword.operator.relational.ts"
+        "keyword.operator.relational.ts",
+        "keyword.operator.assignment.tsx",
+        "keyword.operator.relational.tsx"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1044,8 +1258,12 @@
       "scope": [
         "keyword.operator.comparison.js",
         "keyword.operator.assignment.compound.js",
+        "keyword.operator.comparison.jsx",
+        "keyword.operator.assignment.compound.jsx",
         "keyword.operator.comparison.ts",
-        "keyword.operator.assignment.compound.ts"
+        "keyword.operator.assignment.compound.ts",
+        "keyword.operator.comparison.tsx",
+        "keyword.operator.assignment.compound.tsx"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1056,8 +1274,12 @@
       "scope": [
         "keyword.operator.logical.js",
         "keyword.operator.ternary.js",
+        "keyword.operator.logical.jsx",
+        "keyword.operator.ternary.jsx",
         "keyword.operator.logical.ts",
-        "keyword.operator.ternary.ts"
+        "keyword.operator.ternary.ts",
+        "keyword.operator.logical.tsx",
+        "keyword.operator.ternary.tsx"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1068,10 +1290,20 @@
       "scope": [
         "variable.other.readwrite.alias.js",
         "constant.language.import-export-all.js",
-        "meta.function-call.js support.constant",
+        "meta.function-call support.constant.js",
+        "variable.other.readwrite.alias.jsx",
+        "constant.language.import-export-all.jsx",
+        "meta.function-call support.constant.jsx",
         "variable.other.readwrite.alias.ts",
         "constant.language.import-export-all.ts",
-        "meta.function-call.ts support.constant"
+        "meta.function-call support.constant.ts",
+        "variable.other.readwrite.alias.tsx",
+        "constant.language.import-export-all.tsx",
+        "meta.function-call support.constant.tsx",
+        "meta.function-call.js support.constant",
+        "meta.function-call.jsx support.constant",
+        "meta.function-call.ts support.constant",
+        "meta.function-call.tsx support.constant"
       ],
       "settings": {
         "fontStyle": "",
@@ -1081,8 +1313,11 @@
     {
       "scope": [
         "variable.other.object.js",
+        "variable.other.object.jsx",
         "variable.other.object.ts",
-        "entity.name.type.enum.ts"
+        "variable.other.object.tsx",
+        "entity.name.type.enum.ts",
+        "entity.name.type.enum.tsx"
       ],
       "settings": {
         "fontStyle": "",
@@ -1097,12 +1332,24 @@
         "keyword.control.export.js",
         "keyword.control.default.js",
         "support.type.object.module.js",
+        "keyword.control.import.jsx",
+        "keyword.control.from.jsx",
+        "keyword.control.as.jsx",
+        "keyword.control.export.jsx",
+        "keyword.control.default.jsx",
+        "support.type.object.module.jsx",
         "keyword.control.import.ts",
         "keyword.control.from.ts",
         "keyword.control.as.ts",
         "keyword.control.export.ts",
         "keyword.control.default.ts",
-        "support.type.object.module.ts"
+        "support.type.object.module.ts",
+        "keyword.control.import.tsx",
+        "keyword.control.from.tsx",
+        "keyword.control.as.tsx",
+        "keyword.control.export.tsx",
+        "keyword.control.default.tsx",
+        "support.type.object.module.tsx"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1113,9 +1360,14 @@
       "scope": [
         "variable.parameter.js",
         "keyword.control.trycatch.js",
+        "variable.parameter.jsx",
+        "keyword.control.trycatch.jsx",
         "variable.parameter.ts",
+        "keyword.control.trycatch.ts",
+        "variable.parameter.tsx",
+        "keyword.control.trycatch.tsx",
         "punctuation.decorator.ts",
-        "keyword.control.trycatch.ts"
+        "punctuation.decorator.tsx"
       ],
       "settings": {
         "fontStyle": "",
@@ -1128,11 +1380,20 @@
         "variable.other.object.property.js",
         "variable.other.property.js",
         "support.variable.property.js",
+        "meta.object-literal.key.jsx",
+        "variable.other.object.property.jsx",
+        "variable.other.property.jsx",
+        "support.variable.property.jsx",
         "meta.object-literal.key.ts",
         "variable.other.object.property.ts",
         "variable.other.property.ts",
+        "support.variable.property.ts",
+        "meta.object-literal.key.tsx",
+        "variable.other.object.property.tsx",
+        "variable.other.property.tsx",
+        "support.variable.property.tsx",
         "variable.object.property.ts",
-        "support.variable.property.ts"
+        "variable.object.property.tsx"
       ],
       "settings": {
         "foreground": "#FF9999"
@@ -1142,8 +1403,12 @@
       "scope": [
         "punctuation.definition.binding-pattern.object.js",
         "punctuation.definition.binding-pattern.array.js",
+        "punctuation.definition.binding-pattern.object.jsx",
+        "punctuation.definition.binding-pattern.array.jsx",
         "punctuation.definition.binding-pattern.object.ts",
-        "punctuation.definition.binding-pattern.array.ts"
+        "punctuation.definition.binding-pattern.array.ts",
+        "punctuation.definition.binding-pattern.object.tsx",
+        "punctuation.definition.binding-pattern.array.tsx"
       ],
       "settings": {
         "fontStyle": "",
@@ -1155,9 +1420,17 @@
         "support.constant.math.js",
         "entity.name.type.module.js",
         "entity.name.type.class.js",
+        "support.constant.math.jsx",
+        "entity.name.type.module.jsx",
+        "entity.name.type.class.jsx",
+        "support.constant.math.ts",
         "entity.name.type.module.ts",
         "entity.name.type.class.ts",
-        "entity.other.inherited-class.ts"
+        "support.constant.math.tsx",
+        "entity.name.type.module.tsx",
+        "entity.name.type.class.tsx",
+        "entity.other.inherited-class.ts",
+        "entity.other.inherited-class.tsx"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1167,7 +1440,9 @@
     {
       "scope": [
         "variable.language.this.js",
-        "variable.language.this.ts"
+        "variable.language.this.jsx",
+        "variable.language.this.ts",
+        "variable.language.this.tsx"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1180,7 +1455,12 @@
         "support.type.primitive.ts",
         "entity.name.type.alias.ts",
         "entity.name.type.interface.ts",
-        "meta.interface.ts entity.other.inherited-class.ts"
+        "entity.name.type.tsx",
+        "support.type.primitive.tsx",
+        "entity.name.type.alias.tsx",
+        "entity.name.type.interface.tsx",
+        "meta.interface.ts entity.other.inherited-class.ts",
+        "meta.interface.tsx entity.other.inherited-class.tsx"
       ],
       "settings": {
         "fontStyle": "",
@@ -1189,7 +1469,48 @@
     },
     {
       "scope": [
+        "punctuation.section.embedded.begin.jsx",
+        "punctuation.section.embedded.end.jsx",
+        "punctuation.section.embedded.begin.tsx",
+        "punctuation.section.embedded.end.tsx"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#00BFFF"
+      }
+    },
+    {
+      "scope": [
+        "comment.block.documentation storage.type.class.jsdoc",
+        "comment.block.documentation punctuation.definition.block.tag.jsdoc"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FF1493"
+      }
+    },
+    {
+      "scope": [
+        "comment.block.documentation entity.name.type.instance.jsdoc"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00BFFF"
+      }
+    },
+    {
+      "scope": [
+        "comment.block.documentation variable.other.jsdoc"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FFA500"
+      }
+    },
+    {
+      "scope": [
         "text.html.vue-html",
+        "text.html.vue",
         "source.vue"
       ],
       "settings": {
@@ -1211,7 +1532,9 @@
     {
       "scope": [
         "punctuation.definition.generic.begin.html",
-        "punctuation.definition.generic.end.html"
+        "punctuation.definition.generic.end.html",
+        "punctuation.definition.interpolation.begin.html.vue",
+        "punctuation.definition.interpolation.end.html.vue"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1241,7 +1564,13 @@
         "vue.tag.template.html",
         "vue.tag.script.html",
         "vue.tag.style.html",
-        "vue.tag.reserved.html"
+        "vue.tag.reserved.html",
+        "source.vue meta.tag.structure.template.start.html entity.name.tag.html",
+        "source.vue meta.tag.structure.template.end.html entity.name.tag.html",
+        "source.vue meta.tag.structure.script.start.html entity.name.tag.html",
+        "source.vue meta.tag.structure.script.end.html entity.name.tag.html",
+        "source.vue meta.tag.structure.style.start.html entity.name.tag.html",
+        "source.vue meta.tag.structure.style.end.html entity.name.tag.html"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1250,7 +1579,8 @@
     },
     {
       "scope": [
-        "vue.tag.html"
+        "vue.tag.html",
+        "support.class.component.vue"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1269,7 +1599,9 @@
     },
     {
       "scope": [
-        "vue.attribute.html"
+        "vue.attribute.html",
+        "meta.directive.vue entity.other.attribute-name.html",
+        "entity.other.attribute-name.vue"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1288,7 +1620,11 @@
     },
     {
       "scope": [
-        "vue.attribute.seperator.html"
+        "vue.attribute.seperator.html",
+        "meta.directive.vue punctuation.definition.directive.vue",
+        "meta.directive.vue punctuation.attribute-shorthand.bind.html.vue",
+        "meta.directive.vue punctuation.attribute-shorthand.event.html.vue",
+        "meta.directive.vue punctuation.attribute-shorthand.slot.html.vue"
       ],
       "settings": {
         "fontStyle": "bold",
@@ -1297,7 +1633,8 @@
     },
     {
       "scope": [
-        "vue.attribute.seperator.key-value.html"
+        "vue.attribute.seperator.key-value.html",
+        "meta.directive.vue punctuation.separator.key-value.html"
       ],
       "settings": {
         "fontStyle": "",
@@ -1306,10 +1643,272 @@
     },
     {
       "scope": [
-        "entity.name.tag support.class.component"
+        "entity.name.tag support.class.component",
+        "support.class.component.js",
+        "support.class.component.jsx",
+        "support.class.component.ts",
+        "support.class.component.tsx"
       ],
       "settings": {
+        "fontStyle": "bold",
         "foreground": "#FF69B4"
+      }
+    },
+    {
+      "scope": [
+        "variable.language.special.self.python",
+        "variable.parameter.function.language.special.self.python",
+        "variable.language.special.cls.python",
+        "variable.parameter.function.language.special.cls.python"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#F0E68C"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.decorator.python",
+        "punctuation.definition.decorator.python",
+        "meta.function.decorator.python support.type.python"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FFA500"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter.function.language.python"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FFA500"
+      }
+    },
+    {
+      "scope": [
+        "meta.function-call.arguments.python variable.parameter.function-call.python"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "meta.function-call.generic.python",
+        "support.function.builtin.python"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00FFFF"
+      }
+    },
+    {
+      "scope": [
+        "support.type.python"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00BFFF"
+      }
+    },
+    {
+      "scope": [
+        "storage.type.string.python"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF1493"
+      }
+    },
+    {
+      "scope": [
+        "constant.character.format.placeholder.other.python",
+        "punctuation.definition.fstring-expression.python"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00BFFF"
+      }
+    },
+    {
+      "scope": [
+        "keyword.package.go",
+        "keyword.import.go"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF69B4"
+      }
+    },
+    {
+      "scope": [
+        "support.function.builtin.go"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00FFFF"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.member.go"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "storage.modifier.lifetime.rust",
+        "entity.name.lifetime.rust",
+        "punctuation.definition.lifetime.rust",
+        "meta.attribute.rust"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FFA500"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.macro.rust",
+        "support.macro.rust"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF69B4"
+      }
+    },
+    {
+      "scope": [
+        "variable.language.self.rust"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#F0E68C"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.member.rust"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.property.cpp",
+        "variable.other.object.property.java",
+        "variable.other.object.property.cs"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "variable.language.this.cpp",
+        "variable.language.this.java",
+        "variable.language.this.cs"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#F0E68C"
+      }
+    },
+    {
+      "scope": [
+        "keyword.other.DML.sql",
+        "keyword.other.DDL.sql",
+        "keyword.other.sql"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#FF1493"
+      }
+    },
+    {
+      "scope": [
+        "support.function.sql"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#00FFFF"
+      }
+    },
+    {
+      "scope": [
+        "constant.other.table-name.sql"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#F1FF7B"
+      }
+    },
+    {
+      "scope": [
+        "constant.other.database-name.sql"
+      ],
+      "settings": {
+        "fontStyle": "",
+        "foreground": "#FF9999"
+      }
+    },
+    {
+      "scope": [
+        "markup.inserted.diff"
+      ],
+      "settings": {
+        "foreground": "#00FA9A"
+      }
+    },
+    {
+      "scope": [
+        "markup.deleted.diff"
+      ],
+      "settings": {
+        "foreground": "#FF6347"
+      }
+    },
+    {
+      "scope": [
+        "markup.changed.diff"
+      ],
+      "settings": {
+        "foreground": "#FFA500"
+      }
+    },
+    {
+      "scope": [
+        "meta.diff.range.unified",
+        "punctuation.definition.range.diff"
+      ],
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#00FFFF"
+      }
+    },
+    {
+      "scope": [
+        "invalid.deprecated.line-too-long.git-commit"
+      ],
+      "settings": {
+        "foreground": "#FFA500"
+      }
+    },
+    {
+      "scope": [
+        "invalid.illegal.line-too-long.git-commit"
+      ],
+      "settings": {
+        "foreground": "#FF6347"
       }
     },
     {

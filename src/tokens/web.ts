@@ -169,9 +169,9 @@ export function getVueAndReactTokens(): TokenRule[] {
   const { text, accent, vue } = palette;
 
   return [
-    // Vue
+    // Vue (Vetur + Vue Official / Volar)
     {
-      scope: ["text.html.vue-html", "source.vue"],
+      scope: ["text.html.vue-html", "text.html.vue", "source.vue"],
       settings: { fontStyle: "", foreground: text.white },
     },
     {
@@ -186,6 +186,8 @@ export function getVueAndReactTokens(): TokenRule[] {
       scope: [
         "punctuation.definition.generic.begin.html",
         "punctuation.definition.generic.end.html",
+        "punctuation.definition.interpolation.begin.html.vue",
+        "punctuation.definition.interpolation.end.html.vue",
       ],
       settings: { fontStyle: "bold", foreground: accent.springGreen },
     },
@@ -203,11 +205,17 @@ export function getVueAndReactTokens(): TokenRule[] {
         "vue.tag.script.html",
         "vue.tag.style.html",
         "vue.tag.reserved.html",
+        "source.vue meta.tag.structure.template.start.html entity.name.tag.html",
+        "source.vue meta.tag.structure.template.end.html entity.name.tag.html",
+        "source.vue meta.tag.structure.script.start.html entity.name.tag.html",
+        "source.vue meta.tag.structure.script.end.html entity.name.tag.html",
+        "source.vue meta.tag.structure.style.start.html entity.name.tag.html",
+        "source.vue meta.tag.structure.style.end.html entity.name.tag.html",
       ],
       settings: { fontStyle: "bold", foreground: vue.tagReserved },
     },
     {
-      scope: ["vue.tag.html"],
+      scope: ["vue.tag.html", "support.class.component.vue"],
       settings: { fontStyle: "bold", foreground: vue.tag },
     },
     {
@@ -218,7 +226,11 @@ export function getVueAndReactTokens(): TokenRule[] {
       settings: { fontStyle: "", foreground: vue.tagPunctuation },
     },
     {
-      scope: ["vue.attribute.html"],
+      scope: [
+        "vue.attribute.html",
+        "meta.directive.vue entity.other.attribute-name.html",
+        "entity.other.attribute-name.vue",
+      ],
       settings: { fontStyle: "bold", foreground: vue.attribute },
     },
     {
@@ -226,18 +238,33 @@ export function getVueAndReactTokens(): TokenRule[] {
       settings: { fontStyle: "", foreground: accent.springGreen },
     },
     {
-      scope: ["vue.attribute.seperator.html"],
+      scope: [
+        "vue.attribute.seperator.html",
+        "meta.directive.vue punctuation.definition.directive.vue",
+        "meta.directive.vue punctuation.attribute-shorthand.bind.html.vue",
+        "meta.directive.vue punctuation.attribute-shorthand.event.html.vue",
+        "meta.directive.vue punctuation.attribute-shorthand.slot.html.vue",
+      ],
       settings: { fontStyle: "bold", foreground: vue.bind },
     },
     {
-      scope: ["vue.attribute.seperator.key-value.html"],
+      scope: [
+        "vue.attribute.seperator.key-value.html",
+        "meta.directive.vue punctuation.separator.key-value.html",
+      ],
       settings: { fontStyle: "", foreground: vue.bind },
     },
 
-    // React
+    // React (JSX & TSX)
     {
-      scope: ["entity.name.tag support.class.component"],
-      settings: { foreground: accent.hotPink },
+      scope: [
+        "entity.name.tag support.class.component",
+        "support.class.component.js",
+        "support.class.component.jsx",
+        "support.class.component.ts",
+        "support.class.component.tsx",
+      ],
+      settings: { fontStyle: "bold", foreground: accent.hotPink },
     },
   ];
 }
