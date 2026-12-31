@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.2.2](https://github.com/dhruwlalan/vscode-theme-darklight/compare/v0.2.1...v0.2.2) (2026-12-31)
+
+### Features
+
+* polish low-vision UI cues and refine syntax coverage ([a9e6feb](https://github.com/dhruwlalan/vscode-theme-darklight/commit/a9e6feb8c36b48fbbcf772205165d102e7010d31))
+
 ## [0.2.1](https://github.com/dhruwlalan/vscode-theme-darklight/compare/v0.2.0...v0.2.1) (2026-12-31)
 
 ### Bug Fixes
