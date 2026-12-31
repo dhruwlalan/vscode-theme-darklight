@@ -2,6 +2,7 @@
   "$schema": "vscode://schemas/color-theme",
   "name": "darklight",
   "type": "dark",
+  "semanticHighlighting": true,
   "colors": {
     "focusBorder": "#00FFFF30",
     "foreground": "#FFFFFF",
@@ -2059,5 +2060,83 @@
         "foreground": "#00BFFF"
       }
     }
-  ]
+  ],
+  "semanticTokenColors": {
+    "comment": "#808080",
+    "string": "#00FA9A",
+    "number": "#EE82EE",
+    "boolean": "#EE82EE",
+    "regexp": "#FF9999",
+    "keyword": "#FF1493",
+    "operator": {
+      "foreground": "#EEE8AA",
+      "bold": true
+    },
+    "selfKeyword": {
+      "foreground": "#F0E68C",
+      "bold": true
+    },
+    "variable": "#FFFFFF",
+    "variable.readonly": "#FFFFFF",
+    "variable.defaultLibrary": "#F7FFB3",
+    "parameter": "#FFA500",
+    "parameter.declaration": "#FFA500",
+    "property": "#FF9999",
+    "property.declaration": "#FF9999",
+    "property.defaultLibrary": "#FF9999",
+    "function": "#00FFFF",
+    "function.declaration": "#00FFFF",
+    "function.defaultLibrary": "#00FFFF",
+    "method": "#00FFFF",
+    "method.declaration": "#00FFFF",
+    "class": {
+      "foreground": "#F1FF7B",
+      "bold": true
+    },
+    "class.declaration": {
+      "foreground": "#F1FF7B",
+      "bold": true
+    },
+    "namespace": {
+      "foreground": "#F1FF7B",
+      "bold": true
+    },
+    "enum": "#F7FFB3",
+    "enumMember": "#EE82EE",
+    "interface": "#F1FF7B",
+    "type": "#F1FF7B",
+    "struct": "#F1FF7B",
+    "typeParameter": "#F1FF7B",
+    "macro": {
+      "foreground": "#FF69B4",
+      "bold": true
+    },
+    "decorator": "#FFA500",
+    "*.deprecated": {
+      "strikethrough": true
+    },
+    "interface:typescript": "#00BFFF",
+    "interface:typescriptreact": "#00BFFF",
+    "type:typescript": "#00BFFF",
+    "type:typescriptreact": "#00BFFF",
+    "typeParameter:typescript": "#00BFFF",
+    "typeParameter:typescriptreact": "#00BFFF",
+    "variable.readonly:javascript": "#FFFFFF",
+    "variable.readonly:javascriptreact": "#FFFFFF",
+    "variable.readonly:typescript": "#FFFFFF",
+    "variable.readonly:typescriptreact": "#FFFFFF",
+    "property.readonly:javascript": "#FF9999",
+    "property.readonly:javascriptreact": "#FF9999",
+    "property.readonly:typescript": "#FF9999",
+    "property.readonly:typescriptreact": "#FF9999",
+    "class:python": {
+      "foreground": "#F1FF7B",
+      "bold": true
+    },
+    "class.builtin:python": "#00BFFF",
+    "variable.typeHint:python": "#00BFFF",
+    "function.decorator:python": "#FFA500",
+    "type.defaultLibrary:go": "#00BFFF",
+    "variable.readonly.defaultLibrary:go": "#EE82EE"
+  }
 }
