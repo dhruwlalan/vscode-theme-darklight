@@ -1,7 +1,0 @@
-node_modules
-package-lock.json
-CHANGELOG.md
-themes
-fixtures
-*.vsix
-publishing-guide.html
