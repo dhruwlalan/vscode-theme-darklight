@@ -3,6 +3,7 @@
   "displayName": "DarkLight Theme",
   "description": "An elegantly pleasant dark theme.",
   "version": "0.1.7",
+  "type": "module",
   "publisher": "dhruwlalan",
   "author": "dhruw lalan <dhruwlalan22@gmail.com>",
   "icon": "icon.png",

@@ -1,0 +1,77 @@
+import chroma from "chroma-js";
+
+export function alpha(hex: string, opacity: number): string {
+  return chroma(hex).alpha(opacity).hex().toUpperCase();
+}
+
+export const palette = {
+  surfaces: {
+    titleBar: "#000000",
+    tabsStrip: "#0E0E0E",
+    sideBar: "#0F0F0F",
+    panel: "#141414",
+    editor: "#181818",
+    tabActive: "#191919",
+    indentGuide: "#202020",
+    lineHighlight: "#212121",
+    transparent: "#00000000",
+  },
+  text: {
+    white: "#FFFFFF",
+    titleBar: "#DEF7F7",
+    activityBar: "#D7DAE0",
+    tabInactive: "#C5C5C5",
+    comment: "#808080",
+  },
+  accent: {
+    cyan: "#00FFFF",
+    deepPink: "#FF1493",
+    hotPink: "#FF69B4",
+    springGreen: "#00FA9A",
+    violet: "#EE82EE",
+    coral: "#FF9999",
+    orange: "#FFA500",
+    tomato: "#FF6347",
+    classYellow: "#F1FF7B",
+    classYellowLight: "#F7FFB3",
+    skyBlue: "#00BFFF",
+    operatorLight: "#EEE8AA",
+    operatorMedium: "#F0E68C",
+    operatorDark: "#FFFF00",
+    cssPropName: "#37FFB2",
+    cssPropValue: "#FFF969",
+    scssPlaceholder: "#6ADFFF",
+    destructuring: "#EBF786",
+    interpolation: "#7EA5FA",
+  },
+  vue: {
+    tagReserved: "#3AEDA0",
+    tag: "#00FFC3",
+    tagPunctuation: "#00F7BD",
+    attribute: "#5CF1B1",
+    bind: "#7AFFCC",
+  },
+  // Temporary baseline colors from the original JSONC file; cleaned up in Commit 3.
+  legacy: {
+    oneDarkBadgeBg: "#528BFF",
+    oneDarkBadgeFg: "#F8FAFD",
+    headerNavy: "#000080",
+    darkPlusFg: "#D4D4D4",
+    darkPlusBlue: "#569CD6",
+    darkPlusString: "#CE9178",
+    darkPlusNumber: "#B5CEA8",
+    darkPlusVar: "#9CDCFE",
+    darkPlusRegexChar: "#D16969",
+    darkPlusRegexOp: "#DCDCAA",
+    darkPlusRegexQuant: "#D7BA7D",
+    mdInserted: "#B9EB9F",
+    mdDeleted: "#FF8656",
+    mdHeading: "#6FBEFF",
+    mdQuote: "#C0C0C0",
+    mdFence: "#FB7B7B",
+    mdLang: "#F0FF23",
+    mdList: "#6796E6",
+    mdLinkInline: "#D395FF",
+    mdLinkTitle: "#67A4FF",
+  },
+} as const;
